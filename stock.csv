@@ -1,0 +1,19 @@
+Item,Current Quantity,Reorder Threshold
+Rice,100,50
+Sugar,25,30
+Salt,60,40
+Milk,20,100
+Eggs,120,100
+Bread,15,70
+Cooking Oil,15,20
+Tomato,18,25
+Onion,35,30
+Potato,60,50
+Apple,50,30
+Banana,20,40
+Orange,35,25
+Mango,15,20
+Grapes,18,25
+Lays Chips,12,20
+Oreo Biscuits,30,25
+Good Day Biscuits,10,15

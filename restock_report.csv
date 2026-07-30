@@ -1,0 +1,11 @@
+Item,Current Quantity,Reorder Threshold,Need to Order,Priority
+Sugar,25,30,5,Low
+Milk,20,100,80,Critical
+Bread,15,70,55,Critical
+Cooking Oil,15,20,5,Low
+Tomato,18,25,7,Low
+Banana,20,40,20,Low
+Mango,15,20,5,Low
+Grapes,18,25,7,Low
+Lays Chips,12,20,8,Low
+Good Day Biscuits,10,15,5,Low
